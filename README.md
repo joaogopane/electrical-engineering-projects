@@ -30,7 +30,7 @@ Bem-vindo ao meu repositório de projetos académicos e técnicos. Aqui estão d
 
 - **Contexto:** Análise FMEA de falhas críticas em alternadores, com proposta de plano de manutenção preditiva e preventiva, estimando redução de 70% das falhas e otimização de custos operacionais.
 - **Tecnologias aplicadas:** RCM, FMEA, diagnóstico de sistemas elétricos automotivos (12V).
-- **🔗 Aceder ao PDF:** [Clique aqui para visualizar/descarregar](./pdfs/MSE_João_Gopane.pdf)
+- **🔗 Aceder ao PDF:** [Clique aqui para visualizar/descarregar](https://drive.google.com/file/d/1YoFPmvcRSEeUZEBWdxy9AD3AxMDMYglw/view?usp=sharing)
 
 ---
 
