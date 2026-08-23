@@ -21,7 +21,7 @@ Bem-vindo ao meu repositório de projetos académicos e técnicos. Aqui estão d
 
 - **Contexto:** Dimensionamento de accionamentos para compressão de CO₂ (270.000 t/ano), com motores de 4,5 MW / 6,6 kV, VFDs multinível de 5,0 MVA e arquitetura redundante (Duty/Standby) controlada por PLC.
 - **Tecnologias aplicadas:** Siemens SIMOTICS HV, ABB ACS 6000, controlo PID, proteção anti-surge, simulação em CADe SIMU.
-- **🔗 Aceder ao PDF:** [Clique aqui para visualizar/descarregar](./pdfs/PROJECTO_CAE.pdf)
+- **🔗 Aceder ao PDF:** [Clique aqui para visualizar/descarregar](https://drive.google.com/file/d/1_lleqkU9EDwLWYsXP8NGZZonlkn0GcEn/view?usp=sharing)
 
 ---
 
