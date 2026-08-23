@@ -1,5 +1,4 @@
-# electrical-engineering-projects
-# João Francisco Gopane — Portfólio de Engenharia Eléctrica
+# João Francisco Gopane - Portfólio de Engenharia Eléctrica
 
 Bem-vindo ao meu repositório de projetos académicos e técnicos. Aqui estão disponíveis os principais trabalhos que desenvolvi durante a minha formação em Engenharia Eléctrica, com foco em **Sistemas de Potência, Energias Renováveis, Automação Industrial e Manutenção de Sistemas Energéticos**.
 
@@ -12,7 +11,7 @@ Bem-vindo ao meu repositório de projetos académicos e técnicos. Aqui estão d
 
 - **Contexto:** Projeto de engenharia para a Gopane Power Solutions, visando o fornecimento de energia firme à rede da Eskom (África do Sul), com operação em regime de ponta e modo condensador síncrono.
 - **Tecnologias aplicadas:** Turbinas GE LM6000VELOX (100% H₂), geradores síncronos de 58,8 MVA, transformadores elevadores 13,8/132 kV, disjuntores SF6 e sistema de proteção IEC 61850.
-- **🔗 Aceder ao PDF:** [Clique aqui para visualizar/descarregar](./pdfs/Itheko_HPP_Memoria_Descritiva_v1_0.pdf)
+- **🔗 Aceder ao PDF:** [Clique aqui para visualizar/descarregar](https://drive.google.com/file/d/1Pdt1h1wPrLLiyOToZBAhhbZ5wT5kQ1Ra/view?usp=sharing)
 
 ---
 
