@@ -37,8 +37,8 @@ Bem-vindo ao meu repositório de projetos académicos e técnicos. Aqui estão d
 
 Finalista do curso de Licenciatura em Engenharia Eléctrica pelo Instituto Superior Politécnico de Songo (ISPS). Apaixonado por projetos de grande escala, energias renováveis e automação industrial. Domínio de normas IEC, IEEE, SANS e ASME, bem como ferramentas de simulação e cálculo técnico.
 
-- **Contacto:** [O seu email]
-- **LinkedIn:** [Link para o seu perfil]
+- **Contacto:** [gopane27@gmail.com]
+- **LinkedIn:** [www.linkedin.com/in/joaogopane]
 
 ---
 
